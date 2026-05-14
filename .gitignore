@@ -1,0 +1,30 @@
+# ===== GLOBAL =====
+node_modules/
+.env
+.env.*
+
+# ===== BACKEND =====
+backend/node_modules/
+backend/.env
+
+# ===== CLIENT =====
+client/node_modules/
+client/.env
+
+# ===== BUILD FILES =====
+dist/
+build/
+.vite/
+
+# ===== LOGS =====
+*.log
+logs/
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== DATA / POWER BI =====
+power bi/
+*.csv
+*.pbix
